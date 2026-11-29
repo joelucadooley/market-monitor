@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:25:47Z",
+ "updated": "2026-11-29T06:01:31Z",
  "indices": {
   "SPX": {
    "label": "S&P 500",
@@ -4287,13 +4287,9 @@
    "label": "GBP/USD",
    "group": "fx",
    "decimals": 4,
-   "value": 1.3107,
-   "asOf": "2026-11-27",
+   "value": 1.3099,
+   "asOf": "2026-11-29",
    "history": [
-    [
-     "2026-05-31",
-     1.3452
-    ],
     [
      "2026-06-01",
      1.346
@@ -4809,14 +4805,18 @@
     [
      "2026-11-27",
      1.3107
+    ],
+    [
+     "2026-11-29",
+     1.3099
     ]
    ],
    "status": "live",
    "wk52hi": 1.3825,
    "wk52lo": 1.3035,
-   "ma50": 1.3276,
-   "ma200": 1.3391,
-   "rsi14": 30.0
+   "ma50": 1.327,
+   "ma200": 1.3389,
+   "rsi14": 19.2
   },
   "USDJPY": {
    "label": "USD/JPY",
@@ -5894,7 +5894,7 @@
    "label": "Gold (front-month)",
    "group": "commodities",
    "decimals": 2,
-   "value": 3639.6,
+   "value": 3668.5,
    "asOf": "2026-11-27",
    "history": [
     [
@@ -6415,21 +6415,21 @@
     ],
     [
      "2026-11-27",
-     3639.6
+     3668.5
     ]
    ],
    "status": "live",
    "wk52hi": 5318.4,
    "wk52lo": 3515.4,
-   "ma50": 4049.2,
-   "ma200": 4415.68,
-   "rsi14": 28.6
+   "ma50": 4049.78,
+   "ma200": 4415.82,
+   "rsi14": 30.6
   },
   "SILVER": {
    "label": "Silver (front-month)",
    "group": "commodities",
    "decimals": 3,
-   "value": 43.167,
+   "value": 43.702,
    "asOf": "2026-11-27",
    "history": [
     [
@@ -6950,15 +6950,15 @@
     ],
     [
      "2026-11-27",
-     43.167
+     43.702
     ]
    ],
    "status": "live",
    "wk52hi": 115.08,
    "wk52lo": 40.052,
-   "ma50": 54.594,
-   "ma200": 66.732,
-   "rsi14": 31.4
+   "ma50": 54.605,
+   "ma200": 66.734,
+   "rsi14": 32.9
   },
   "WTI": {
    "label": "WTI Crude",
@@ -7499,7 +7499,7 @@
    "label": "Brent Crude",
    "group": "commodities",
    "decimals": 2,
-   "value": 95.44,
+   "value": 90.84,
    "asOf": "2026-11-27",
    "history": [
     [
@@ -8020,21 +8020,21 @@
     ],
     [
      "2026-11-27",
-     95.44
+     90.84
     ]
    ],
    "status": "live",
    "wk52hi": 118.35,
    "wk52lo": 58.92,
-   "ma50": 102.27,
-   "ma200": 95.08,
-   "rsi14": 44.5
+   "ma50": 102.17,
+   "ma200": 95.05,
+   "rsi14": 37.2
   },
   "COPPER": {
    "label": "Copper (front-month)",
    "group": "commodities",
    "decimals": 3,
-   "value": 5.517,
+   "value": 5.601,
    "asOf": "2026-11-27",
    "history": [
     [
@@ -8555,15 +8555,15 @@
     ],
     [
      "2026-11-27",
-     5.517
+     5.601
     ]
    ],
    "status": "live",
    "wk52hi": 6.804,
    "wk52lo": 5.161,
-   "ma50": 6.35,
+   "ma50": 6.352,
    "ma200": 6.215,
-   "rsi14": 29.4
+   "rsi14": 32.7
   }
  },
  "crypto": {
@@ -8571,8 +8571,8 @@
    "label": "Bitcoin",
    "group": "crypto",
    "decimals": 0,
-   "value": 59342.0,
-   "asOf": "2026-11-28",
+   "value": 59533.0,
+   "asOf": "2026-11-29",
    "history": [
     [
      "2026-07-22",
@@ -9091,23 +9091,23 @@
      59866.0
     ],
     [
-     "2026-11-28",
-     59342.0
+     "2026-11-29",
+     59533.0
     ]
    ],
    "status": "live",
    "wk52hi": 96929.0,
    "wk52lo": 58559.0,
-   "ma50": 73778.0,
-   "ma200": 71705.0,
-   "rsi14": 32.0
+   "ma50": 73782.0,
+   "ma200": 71706.0,
+   "rsi14": 33.0
   },
   "ETH": {
    "label": "Ethereum",
    "group": "crypto",
    "decimals": 2,
-   "value": 1645.53,
-   "asOf": "2026-11-28",
+   "value": 1650.94,
+   "asOf": "2026-11-29",
    "history": [
     [
      "2026-07-22",
@@ -9626,16 +9626,16 @@
      1661.08
     ],
     [
-     "2026-11-28",
-     1645.53
+     "2026-11-29",
+     1650.94
     ]
    ],
    "status": "live",
    "wk52hi": 3354.72,
    "wk52lo": 1564.82,
-   "ma50": 2134.16,
-   "ma200": 2103.09,
-   "rsi14": 37.5
+   "ma50": 2134.27,
+   "ma200": 2103.12,
+   "rsi14": 37.9
   }
  },
  "watchlist": {
@@ -24092,7 +24092,7 @@
   "bullets": [
    "US equities advancing, S&P 500 +1.59% \u00b7 VIX 23.8 (elevated).",
    "Sector leader: Technology +2.80% \u00b7 Laggard: Utilities +0.28%.",
-   "Biggest mover: Silver (front-month) (SILVER) +7.78% on the day.",
+   "Biggest mover: Silver (front-month) (SILVER) +9.11% on the day.",
    "US 2s10s curve is positively sloped at +24bp.",
    "Cross-asset check: equities, credit, and volatility are aligned risk-on.",
    "Breadth: 11/11 sectors positive on the day, 8/16 watchlist names trading above their 50-day average."
