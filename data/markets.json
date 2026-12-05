@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:28:13Z",
+ "updated": "2026-12-05T17:47:28Z",
  "indices": {
   "SPX": {
    "label": "S&P 500",
@@ -8571,13 +8571,9 @@
    "label": "Bitcoin",
    "group": "crypto",
    "decimals": 0,
-   "value": 44793.0,
+   "value": 44800.0,
    "asOf": "2026-12-05",
    "history": [
-    [
-     "2026-07-28",
-     63871.0
-    ],
     [
      "2026-07-29",
      63908.0
@@ -9091,28 +9087,28 @@
      52761.0
     ],
     [
+     "2026-12-04",
+     45358.0
+    ],
+    [
      "2026-12-05",
-     44793.0
+     44800.0
     ]
    ],
    "status": "live",
    "wk52hi": 96929.0,
-   "wk52lo": 44793.0,
-   "ma50": 70586.0,
-   "ma200": 71023.0,
-   "rsi14": 18.0
+   "wk52lo": 44800.0,
+   "ma50": 69863.0,
+   "ma200": 70866.0,
+   "rsi14": 13.0
   },
   "ETH": {
    "label": "Ethereum",
    "group": "crypto",
    "decimals": 2,
-   "value": 1406.63,
+   "value": 1373.57,
    "asOf": "2026-12-05",
    "history": [
-    [
-     "2026-07-28",
-     1919.95
-    ],
     [
      "2026-07-29",
      1908.52
@@ -9626,16 +9622,20 @@
      1610.95
     ],
     [
+     "2026-12-04",
+     1412.35
+    ],
+    [
      "2026-12-05",
-     1406.63
+     1373.57
     ]
    ],
    "status": "live",
    "wk52hi": 3354.72,
-   "wk52lo": 1406.63,
-   "ma50": 2030.24,
-   "ma200": 2085.31,
-   "rsi14": 27.7
+   "wk52lo": 1373.57,
+   "ma50": 2009.43,
+   "ma200": 2081.66,
+   "rsi14": 15.5
   }
  },
  "watchlist": {
@@ -24092,7 +24092,7 @@
   "bullets": [
    "US equities retreating, S&P 500 -1.47% \u00b7 VIX 21.7 (elevated).",
    "Sector leader: Health Care +1.57% \u00b7 Laggard: Technology -3.76%.",
-   "Biggest mover: Bitcoin (BTC) -15.10% on the day.",
+   "Biggest mover: Nvidia (NVDA) -7.81% on the day.",
    "US 2s10s curve is positively sloped at +22bp.",
    "Cross-asset check: equities, credit, and volatility are aligned risk-off.",
    "Breadth: 5/11 sectors positive on the day, 8/16 watchlist names trading above their 50-day average."
