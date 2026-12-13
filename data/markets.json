@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:56:29Z",
+ "updated": "2026-12-13T05:49:59Z",
  "indices": {
   "SPX": {
    "label": "S&P 500",
@@ -4287,13 +4287,9 @@
    "label": "GBP/USD",
    "group": "fx",
    "decimals": 4,
-   "value": 1.2908,
-   "asOf": "2026-12-11",
+   "value": 1.2918,
+   "asOf": "2026-12-12",
    "history": [
-    [
-     "2026-06-14",
-     1.345
-    ],
     [
      "2026-06-15",
      1.3416
@@ -4809,14 +4805,18 @@
     [
      "2026-12-11",
      1.2908
+    ],
+    [
+     "2026-12-12",
+     1.2918
     ]
    ],
    "status": "live",
    "wk52hi": 1.3825,
    "wk52lo": 1.2908,
-   "ma50": 1.3223,
-   "ma200": 1.3369,
-   "rsi14": 31.8
+   "ma50": 1.3217,
+   "ma200": 1.3367,
+   "rsi14": 37.4
   },
   "USDJPY": {
    "label": "USD/JPY",
@@ -6429,7 +6429,7 @@
    "label": "Silver (front-month)",
    "group": "commodities",
    "decimals": 3,
-   "value": 43.292,
+   "value": 43.682,
    "asOf": "2026-12-11",
    "history": [
     [
@@ -6950,15 +6950,15 @@
     ],
     [
      "2026-12-11",
-     43.292
+     43.682
     ]
    ],
    "status": "live",
    "wk52hi": 115.08,
    "wk52lo": 40.052,
-   "ma50": 50.808,
-   "ma200": 64.87,
-   "rsi14": 57.0
+   "ma50": 50.816,
+   "ma200": 64.872,
+   "rsi14": 58.4
   },
   "WTI": {
    "label": "WTI Crude",
@@ -7499,7 +7499,7 @@
    "label": "Brent Crude",
    "group": "commodities",
    "decimals": 2,
-   "value": 84.77,
+   "value": 83.04,
    "asOf": "2026-12-11",
    "history": [
     [
@@ -8020,21 +8020,21 @@
     ],
     [
      "2026-12-11",
-     84.77
+     83.04
     ]
    ],
    "status": "live",
    "wk52hi": 118.35,
    "wk52lo": 58.92,
-   "ma50": 99.95,
-   "ma200": 96.15,
-   "rsi14": 33.8
+   "ma50": 99.92,
+   "ma200": 96.14,
+   "rsi14": 31.6
   },
   "COPPER": {
    "label": "Copper (front-month)",
    "group": "commodities",
    "decimals": 3,
-   "value": 5.389,
+   "value": 5.464,
    "asOf": "2026-12-11",
    "history": [
     [
@@ -8555,15 +8555,15 @@
     ],
     [
      "2026-12-11",
-     5.389
+     5.464
     ]
    ],
    "status": "live",
    "wk52hi": 6.804,
-   "wk52lo": 5.284,
-   "ma50": 6.127,
+   "wk52lo": 5.287,
+   "ma50": 6.129,
    "ma200": 6.2,
-   "rsi14": 46.6
+   "rsi14": 49.5
   }
  },
  "crypto": {
@@ -8571,8 +8571,8 @@
    "label": "Bitcoin",
    "group": "crypto",
    "decimals": 0,
-   "value": 47792.0,
-   "asOf": "2026-12-12",
+   "value": 48423.0,
+   "asOf": "2026-12-13",
    "history": [
     [
      "2026-08-05",
@@ -9091,23 +9091,23 @@
      46930.0
     ],
     [
-     "2026-12-12",
-     47792.0
+     "2026-12-13",
+     48423.0
     ]
    ],
    "status": "live",
    "wk52hi": 96929.0,
    "wk52lo": 43018.0,
-   "ma50": 64998.0,
-   "ma200": 69837.0,
-   "rsi14": 31.0
+   "ma50": 65011.0,
+   "ma200": 69840.0,
+   "rsi14": 32.0
   },
   "ETH": {
    "label": "Ethereum",
    "group": "crypto",
    "decimals": 2,
-   "value": 1466.8,
-   "asOf": "2026-12-12",
+   "value": 1487.23,
+   "asOf": "2026-12-13",
    "history": [
     [
      "2026-08-05",
@@ -9626,16 +9626,16 @@
      1448.63
     ],
     [
-     "2026-12-12",
-     1466.8
+     "2026-12-13",
+     1487.23
     ]
    ],
    "status": "live",
    "wk52hi": 3354.72,
    "wk52lo": 1327.89,
-   "ma50": 1874.0,
-   "ma200": 2058.71,
-   "rsi14": 36.0
+   "ma50": 1874.41,
+   "ma200": 2058.82,
+   "rsi14": 38.0
   }
  },
  "watchlist": {
@@ -24092,7 +24092,7 @@
   "bullets": [
    "US equities advancing, S&P 500 +0.27% \u00b7 VIX 23.2 (elevated).",
    "Sector leader: Communication Services +1.32% \u00b7 Laggard: Energy -4.81%.",
-   "Biggest mover: Brent Crude (BRENT) -6.00% on the day.",
+   "Biggest mover: Brent Crude (BRENT) -7.92% on the day.",
    "US 2s10s curve is positively sloped at +15bp.",
    "Cross-asset check: equities and credit/vol disagree \u2014 a divergence worth treating skeptically rather than at face value.",
    "Breadth: 6/11 sectors positive on the day, 6/16 watchlist names trading above their 50-day average."
