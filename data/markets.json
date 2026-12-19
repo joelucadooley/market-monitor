@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:20:57Z",
+ "updated": "2026-12-19T04:13:21Z",
  "indices": {
   "SPX": {
    "label": "S&P 500",
@@ -1610,13 +1610,9 @@
    "label": "FTSE 100",
    "group": "indices",
    "decimals": 0,
-   "value": 10596.0,
-   "asOf": "2026-12-17",
+   "value": 10685.0,
+   "asOf": "2026-12-18",
    "history": [
-    [
-     "2026-06-18",
-     10400.0
-    ],
     [
      "2026-06-19",
      10363.0
@@ -2132,26 +2128,26 @@
     [
      "2026-12-17",
      10596.0
+    ],
+    [
+     "2026-12-18",
+     10685.0
     ]
    ],
    "status": "live",
    "wk52hi": 10978.0,
    "wk52lo": 9838.0,
-   "ma50": 10727.0,
-   "ma200": 10573.0,
-   "rsi14": 44.0
+   "ma50": 10729.0,
+   "ma200": 10575.0,
+   "rsi14": 50.0
   },
   "DAX": {
    "label": "DAX",
    "group": "indices",
    "decimals": 0,
-   "value": 25176.0,
-   "asOf": "2026-12-17",
+   "value": 25465.0,
+   "asOf": "2026-12-18",
    "history": [
-    [
-     "2026-06-19",
-     24986.0
-    ],
     [
      "2026-06-22",
      25140.0
@@ -2667,26 +2663,26 @@
     [
      "2026-12-17",
      25176.0
+    ],
+    [
+     "2026-12-18",
+     25465.0
     ]
    ],
    "status": "live",
    "wk52hi": 26772.0,
    "wk52lo": 22301.0,
-   "ma50": 25646.0,
-   "ma200": 25067.0,
-   "rsi14": 45.0
+   "ma50": 25654.0,
+   "ma200": 25074.0,
+   "rsi14": 52.0
   },
   "N225": {
    "label": "Nikkei 225",
    "group": "indices",
    "decimals": 0,
-   "value": 59766.0,
-   "asOf": "2026-12-17",
+   "value": 60482.0,
+   "asOf": "2026-12-18",
    "history": [
-    [
-     "2026-06-09",
-     65417.0
-    ],
     [
      "2026-06-10",
      64179.0
@@ -3202,14 +3198,18 @@
     [
      "2026-12-17",
      59766.0
+    ],
+    [
+     "2026-12-18",
+     60482.0
     ]
    ],
    "status": "live",
    "wk52hi": 72366.0,
    "wk52lo": 49002.0,
-   "ma50": 61717.0,
-   "ma200": 62610.0,
-   "rsi14": 54.0
+   "ma50": 61513.0,
+   "ma200": 62626.0,
+   "rsi14": 52.0
   },
   "VIX": {
    "label": "CBOE Volatility (VIX)",
@@ -5357,7 +5357,7 @@
    "label": "US Dollar Index",
    "group": "fx",
    "decimals": 2,
-   "value": 106.44,
+   "value": 106.29,
    "asOf": "2026-12-18",
    "history": [
     [
@@ -5878,15 +5878,15 @@
     ],
     [
      "2026-12-18",
-     106.44
+     106.29
     ]
    ],
    "status": "live",
    "wk52hi": 106.62,
    "wk52lo": 96.22,
-   "ma50": 103.39,
+   "ma50": 103.38,
    "ma200": 100.7,
-   "rsi14": 71.0
+   "rsi14": 70.0
   }
  },
  "commodities": {
@@ -8571,7 +8571,7 @@
    "label": "Bitcoin",
    "group": "crypto",
    "decimals": 0,
-   "value": 45754.0,
+   "value": 46971.0,
    "asOf": "2026-12-19",
    "history": [
     [
@@ -9092,21 +9092,21 @@
     ],
     [
      "2026-12-19",
-     45754.0
+     46971.0
     ]
    ],
    "status": "live",
    "wk52hi": 96929.0,
    "wk52lo": 43018.0,
-   "ma50": 60821.0,
-   "ma200": 68997.0,
-   "rsi14": 51.0
+   "ma50": 60846.0,
+   "ma200": 69003.0,
+   "rsi14": 54.0
   },
   "ETH": {
    "label": "Ethereum",
    "group": "crypto",
    "decimals": 2,
-   "value": 1521.76,
+   "value": 1557.38,
    "asOf": "2026-12-19",
    "history": [
     [
@@ -9627,15 +9627,15 @@
     ],
     [
      "2026-12-19",
-     1521.76
+     1557.38
     ]
    ],
    "status": "live",
    "wk52hi": 3354.72,
    "wk52lo": 1327.89,
-   "ma50": 1765.63,
-   "ma200": 2041.07,
-   "rsi14": 58.4
+   "ma50": 1766.34,
+   "ma200": 2041.24,
+   "rsi14": 60.6
   }
  },
  "watchlist": {
@@ -24092,7 +24092,7 @@
   "bullets": [
    "US equities advancing, S&P 500 +1.45% \u00b7 VIX 17.4 (normal).",
    "Sector leader: Communication Services +2.58% \u00b7 Laggard: Health Care +0.13%.",
-   "Biggest mover: Ethereum (ETH) +6.03% on the day.",
+   "Biggest mover: Ethereum (ETH) +8.51% on the day.",
    "US 2s10s curve is positively sloped at +18bp.",
    "Cross-asset check: equities, credit, and volatility are aligned risk-on.",
    "Breadth: 11/11 sectors positive on the day, 6/16 watchlist names trading above their 50-day average."
