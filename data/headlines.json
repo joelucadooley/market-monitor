@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-20T21:10:51Z",
+ "updated": "2026-12-21T04:56:07Z",
  "items": [
   {
    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
    "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
    "published": "2026-12-20T20:06:14Z",
+   "source": "CNBC Markets"
+  },
+  {
+   "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "published": "2026-12-21T01:35:58Z",
+   "source": "CNBC Markets"
+  },
+  {
+   "title": "Nvidia customer Megaspeed could face further action in Singapore",
+   "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "published": "2026-12-21T03:38:01Z",
    "source": "CNBC Markets"
   },
   {
@@ -14,9 +26,9 @@
    "source": "CNBC Markets"
   },
   {
-   "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+   "title": "SpaceX aborts Starship test flight due to fuel leak",
    "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "published": "2026-12-20T21:03:41Z",
+   "published": "2026-12-20T22:39:30Z",
    "source": "CNBC Markets"
   },
   {
@@ -32,24 +44,6 @@
    "source": "CNBC Markets"
   },
   {
-   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-   "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-   "published": "2026-12-20T12:45:45Z",
-   "source": "CNBC Markets"
-  },
-  {
-   "title": "New Berkshire buys push its Delta stake above 10%",
-   "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-   "published": "2026-12-20T12:30:21Z",
-   "source": "CNBC Markets"
-  },
-  {
-   "title": "Running shoes are booming. Wall Street isn't sold",
-   "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-   "published": "2026-12-20T13:00:01Z",
-   "source": "CNBC Markets"
-  },
-  {
    "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here\u2019s what may be on the table",
    "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
    "published": "2026-12-19T14:30:01Z",
@@ -62,15 +56,21 @@
    "source": "CNBC Markets"
   },
   {
-   "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here\u2019s how to get it",
-   "link": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
-   "published": "2026-12-20T14:30:01Z",
+   "title": "Ignore death crosses and other nonsense \u2014 signs of market resilience are everywhere",
+   "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+   "published": "2026-12-20T23:45:53Z",
    "source": "CNBC Markets"
   },
   {
-   "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
-   "link": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
-   "published": "2026-12-20T13:00:01Z",
+   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+   "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+   "published": "2026-12-20T12:45:45Z",
+   "source": "CNBC Markets"
+  },
+  {
+   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+   "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+   "published": "2026-12-19T14:59:19Z",
    "source": "CNBC Markets"
   }
  ],
