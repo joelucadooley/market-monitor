@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:47:40Z",
+ "updated": "2026-12-23T09:44:28Z",
  "banks": {
   "US": {
    "label": "Federal Reserve (upper target)",
@@ -375,12 +375,8 @@
    "label": "Bank of England",
    "units": "%",
    "value": 4.0,
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "history": [
-    [
-     "2026-08-17",
-     3.75
-    ],
     [
      "2026-08-18",
      3.75
@@ -735,6 +731,10 @@
     ],
     [
      "2026-12-21",
+     4.0
+    ],
+    [
+     "2026-12-22",
      4.0
     ]
    ],
@@ -1501,7 +1501,7 @@
      1.25
     ]
    ],
-   "status": "live"
+   "status": "stale"
   },
   "CH": {
    "label": "Swiss National Bank",
@@ -1894,7 +1894,7 @@
      0.0
     ]
    ],
-   "status": "live"
+   "status": "stale"
   },
   "CA": {
    "label": "Bank of Canada",
@@ -2283,7 +2283,7 @@
      2.75
     ]
    ],
-   "status": "live"
+   "status": "stale"
   },
   "AU": {
    "label": "Reserve Bank of Australia",
@@ -2664,7 +2664,7 @@
      4.85
     ]
    ],
-   "status": "live"
+   "status": "stale"
   },
   "SE": {
    "label": "Riksbank",
@@ -3041,7 +3041,7 @@
      2.0
     ]
    ],
-   "status": "live"
+   "status": "stale"
   },
   "NO": {
    "label": "Norges Bank",
@@ -3418,7 +3418,7 @@
      4.5
     ]
    ],
-   "status": "live"
+   "status": "stale"
   },
   "BR": {
    "label": "Central Bank of Brazil",
@@ -3827,7 +3827,7 @@
      13.75
     ]
    ],
-   "status": "live"
+   "status": "stale"
   },
   "IN": {
    "label": "Reserve Bank of India",
@@ -4252,7 +4252,7 @@
      5.5
     ]
    ],
-   "status": "live"
+   "status": "stale"
   },
   "KR": {
    "label": "Bank of Korea",
@@ -4689,7 +4689,7 @@
      3.25
     ]
    ],
-   "status": "live"
+   "status": "stale"
   },
   "MX": {
    "label": "Banco de M\u00e9xico",
@@ -5098,7 +5098,7 @@
      6.25
     ]
    ],
-   "status": "live"
+   "status": "stale"
   },
   "NZ": {
    "label": "RBNZ",
@@ -5483,7 +5483,7 @@
      3.0
     ]
    ],
-   "status": "live"
+   "status": "stale"
   },
   "ZA": {
    "label": "South African Reserve Bank",
@@ -5868,20 +5868,16 @@
      7.25
     ]
    ],
-   "status": "live"
+   "status": "stale"
   }
  },
  "uk": {
   "sonia": {
    "label": "SONIA (overnight)",
    "units": "%",
-   "value": 3.9863,
-   "asOf": "2026-12-18",
+   "value": 3.9842,
+   "asOf": "2026-12-21",
    "history": [
-    [
-     "2026-08-14",
-     3.7307
-    ],
     [
      "2026-08-17",
      3.7312
@@ -6237,6 +6233,10 @@
     [
      "2026-12-18",
      3.9863
+    ],
+    [
+     "2026-12-21",
+     3.9842
     ]
    ],
    "status": "live"

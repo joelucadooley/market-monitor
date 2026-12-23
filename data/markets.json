@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-23T02:47:40Z",
+ "updated": "2026-12-23T09:44:28Z",
  "indices": {
   "SPX": {
    "label": "S&P 500",
    "group": "indices",
    "decimals": 0,
-   "value": 7318.0,
-   "asOf": "2026-12-22",
+   "value": 7349.0,
+   "asOf": "2026-12-21",
    "history": [
+    [
+     "2026-06-17",
+     7420.0
+    ],
     [
      "2026-06-18",
      7501.0
@@ -523,26 +527,26 @@
     [
      "2026-12-21",
      7349.0
-    ],
-    [
-     "2026-12-22",
-     7318.0
     ]
    ],
    "status": "live",
    "wk52hi": 7819.0,
    "wk52lo": 6344.0,
-   "ma50": 7420.0,
-   "ma200": 7385.0,
-   "rsi14": 46.0
+   "ma50": 7430.0,
+   "ma200": 7382.0,
+   "rsi14": 48.0
   },
   "DJI": {
    "label": "Dow Jones Ind. Avg.",
    "group": "indices",
    "decimals": 0,
-   "value": 49781.0,
-   "asOf": "2026-12-22",
+   "value": 49800.0,
+   "asOf": "2026-12-21",
    "history": [
+    [
+     "2026-06-17",
+     51493.0
+    ],
     [
      "2026-06-18",
      51565.0
@@ -1058,26 +1062,26 @@
     [
      "2026-12-21",
      49800.0
-    ],
-    [
-     "2026-12-22",
-     49781.0
     ]
    ],
    "status": "live",
    "wk52hi": 54349.0,
    "wk52lo": 45167.0,
-   "ma50": 51010.0,
-   "ma200": 50850.0,
-   "rsi14": 38.0
+   "ma50": 51051.0,
+   "ma200": 50840.0,
+   "rsi14": 41.0
   },
   "NDX": {
    "label": "Nasdaq Composite",
    "group": "indices",
    "decimals": 0,
-   "value": 24746.0,
-   "asOf": "2026-12-22",
+   "value": 25017.0,
+   "asOf": "2026-12-21",
    "history": [
+    [
+     "2026-06-17",
+     26022.0
+    ],
     [
      "2026-06-18",
      26518.0
@@ -1593,30 +1597,22 @@
     [
      "2026-12-21",
      25017.0
-    ],
-    [
-     "2026-12-22",
-     24746.0
     ]
    ],
    "status": "live",
    "wk52hi": 27600.0,
    "wk52lo": 20795.0,
-   "ma50": 24931.0,
-   "ma200": 25296.0,
-   "rsi14": 51.0
+   "ma50": 24981.0,
+   "ma200": 25286.0,
+   "rsi14": 52.0
   },
   "FTSE": {
    "label": "FTSE 100",
    "group": "indices",
    "decimals": 0,
-   "value": 10754.0,
-   "asOf": "2026-12-21",
+   "value": 10861.0,
+   "asOf": "2026-12-23",
    "history": [
-    [
-     "2026-06-22",
-     10438.0
-    ],
     [
      "2026-06-23",
      10429.0
@@ -2132,26 +2128,26 @@
     [
      "2026-12-21",
      10754.0
+    ],
+    [
+     "2026-12-23",
+     10861.0
     ]
    ],
    "status": "live",
    "wk52hi": 10978.0,
    "wk52lo": 9866.0,
-   "ma50": 10731.0,
-   "ma200": 10578.0,
-   "rsi14": 48.0
+   "ma50": 10736.0,
+   "ma200": 10580.0,
+   "rsi14": 47.0
   },
   "DAX": {
    "label": "DAX",
    "group": "indices",
    "decimals": 0,
-   "value": 25787.0,
-   "asOf": "2026-12-21",
+   "value": 26237.0,
+   "asOf": "2026-12-23",
    "history": [
-    [
-     "2026-06-23",
-     24894.0
-    ],
     [
      "2026-06-24",
      24740.0
@@ -2667,20 +2663,24 @@
     [
      "2026-12-21",
      25787.0
+    ],
+    [
+     "2026-12-23",
+     26237.0
     ]
    ],
    "status": "live",
    "wk52hi": 26772.0,
    "wk52lo": 22301.0,
-   "ma50": 25664.0,
-   "ma200": 25085.0,
-   "rsi14": 54.0
+   "ma50": 25684.0,
+   "ma200": 25098.0,
+   "rsi14": 57.0
   },
   "N225": {
    "label": "Nikkei 225",
    "group": "indices",
    "decimals": 0,
-   "value": 60342.0,
+   "value": 60197.0,
    "asOf": "2026-12-23",
    "history": [
     [
@@ -3201,22 +3201,22 @@
     ],
     [
      "2026-12-23",
-     60342.0
+     60197.0
     ]
    ],
    "status": "live",
    "wk52hi": 72366.0,
    "wk52lo": 50339.0,
-   "ma50": 61167.0,
-   "ma200": 62648.0,
-   "rsi14": 49.0
+   "ma50": 61164.0,
+   "ma200": 62647.0,
+   "rsi14": 48.0
   },
   "VIX": {
    "label": "CBOE Volatility (VIX)",
    "group": "indices",
    "decimals": 2,
-   "value": 17.35,
-   "asOf": "2026-12-22",
+   "value": 17.33,
+   "asOf": "2026-12-23",
    "history": [
     [
      "2026-06-23",
@@ -3735,8 +3735,8 @@
      17.0
     ],
     [
-     "2026-12-22",
-     17.35
+     "2026-12-23",
+     17.33
     ]
    ],
    "status": "live",
@@ -3744,7 +3744,7 @@
    "wk52lo": 13.47,
    "ma50": 21.42,
    "ma200": 18.75,
-   "rsi14": 48.1
+   "rsi14": 48.0
   }
  },
  "fx": {
@@ -3752,7 +3752,7 @@
    "label": "EUR/USD",
    "group": "fx",
    "decimals": 4,
-   "value": 1.0693,
+   "value": 1.0688,
    "asOf": "2026-12-23",
    "history": [
     [
@@ -4273,7 +4273,7 @@
     ],
     [
      "2026-12-23",
-     1.0693
+     1.0688
     ]
    ],
    "status": "live",
@@ -4281,13 +4281,13 @@
    "wk52lo": 1.0672,
    "ma50": 1.1003,
    "ma200": 1.1408,
-   "rsi14": 36.7
+   "rsi14": 36.4
   },
   "GBPUSD": {
    "label": "GBP/USD",
    "group": "fx",
    "decimals": 4,
-   "value": 1.2781,
+   "value": 1.2769,
    "asOf": "2026-12-23",
    "history": [
     [
@@ -4808,7 +4808,7 @@
     ],
     [
      "2026-12-23",
-     1.2781
+     1.2769
     ]
    ],
    "status": "live",
@@ -4816,13 +4816,13 @@
    "wk52lo": 1.276,
    "ma50": 1.3155,
    "ma200": 1.3348,
-   "rsi14": 26.0
+   "rsi14": 25.1
   },
   "USDJPY": {
    "label": "USD/JPY",
    "group": "fx",
    "decimals": 2,
-   "value": 161.65,
+   "value": 161.75,
    "asOf": "2026-12-23",
    "history": [
     [
@@ -5343,7 +5343,7 @@
     ],
     [
      "2026-12-23",
-     161.65
+     161.75
     ]
    ],
    "status": "live",
@@ -5351,13 +5351,13 @@
    "wk52lo": 152.45,
    "ma50": 159.42,
    "ma200": 159.3,
-   "rsi14": 63.6
+   "rsi14": 64.8
   },
   "DXY": {
    "label": "US Dollar Index",
    "group": "fx",
    "decimals": 2,
-   "value": 106.18,
+   "value": 106.24,
    "asOf": "2026-12-23",
    "history": [
     [
@@ -5878,7 +5878,7 @@
     ],
     [
      "2026-12-23",
-     106.18
+     106.24
     ]
    ],
    "status": "live",
@@ -5886,7 +5886,7 @@
    "wk52lo": 96.22,
    "ma50": 103.53,
    "ma200": 100.77,
-   "rsi14": 65.1
+   "rsi14": 65.6
   }
  },
  "commodities": {
@@ -5894,7 +5894,7 @@
    "label": "Gold (front-month)",
    "group": "commodities",
    "decimals": 2,
-   "value": 3625.1,
+   "value": 3620.9,
    "asOf": "2026-12-23",
    "history": [
     [
@@ -6415,21 +6415,21 @@
     ],
     [
      "2026-12-23",
-     3625.1
+     3620.9
     ]
    ],
    "status": "live",
    "wk52hi": 5318.4,
    "wk52lo": 3515.4,
-   "ma50": 3859.19,
-   "ma200": 4288.36,
-   "rsi14": 36.3
+   "ma50": 3859.11,
+   "ma200": 4288.34,
+   "rsi14": 35.8
   },
   "SILVER": {
    "label": "Silver (front-month)",
    "group": "commodities",
    "decimals": 3,
-   "value": 41.86,
+   "value": 41.525,
    "asOf": "2026-12-23",
    "history": [
     [
@@ -6950,21 +6950,21 @@
     ],
     [
      "2026-12-23",
-     41.86
+     41.525
     ]
    ],
    "status": "live",
    "wk52hi": 115.08,
    "wk52lo": 40.052,
-   "ma50": 47.927,
-   "ma200": 63.129,
-   "rsi14": 35.3
+   "ma50": 47.92,
+   "ma200": 63.127,
+   "rsi14": 33.7
   },
   "WTI": {
    "label": "WTI Crude",
    "group": "commodities",
    "decimals": 2,
-   "value": 84.04,
+   "value": 81.93,
    "asOf": "2026-12-23",
    "history": [
     [
@@ -7485,21 +7485,21 @@
     ],
     [
      "2026-12-23",
-     84.04
+     81.93
     ]
    ],
    "status": "live",
    "wk52hi": 112.95,
    "wk52lo": 55.99,
-   "ma50": 88.67,
-   "ma200": 89.59,
-   "rsi14": 49.2
+   "ma50": 88.63,
+   "ma200": 89.58,
+   "rsi14": 44.4
   },
   "BRENT": {
    "label": "Brent Crude",
    "group": "commodities",
    "decimals": 2,
-   "value": 90.78,
+   "value": 88.58,
    "asOf": "2026-12-23",
    "history": [
     [
@@ -8020,21 +8020,21 @@
     ],
     [
      "2026-12-23",
-     90.78
+     88.58
     ]
    ],
    "status": "live",
    "wk52hi": 118.35,
    "wk52lo": 59.96,
-   "ma50": 97.64,
-   "ma200": 96.31,
-   "rsi14": 45.9
+   "ma50": 97.6,
+   "ma200": 96.3,
+   "rsi14": 42.4
   },
   "COPPER": {
    "label": "Copper (front-month)",
    "group": "commodities",
    "decimals": 3,
-   "value": 5.481,
+   "value": 5.453,
    "asOf": "2026-12-23",
    "history": [
     [
@@ -8555,15 +8555,15 @@
     ],
     [
      "2026-12-23",
-     5.481
+     5.453
     ]
    ],
    "status": "live",
    "wk52hi": 6.804,
    "wk52lo": 5.222,
-   "ma50": 5.927,
+   "ma50": 5.926,
    "ma200": 6.18,
-   "rsi14": 43.2
+   "rsi14": 41.5
   }
  },
  "crypto": {
@@ -8571,13 +8571,9 @@
    "label": "Bitcoin",
    "group": "crypto",
    "decimals": 0,
-   "value": 47137.0,
+   "value": 47149.0,
    "asOf": "2026-12-23",
    "history": [
-    [
-     "2026-08-15",
-     63024.0
-    ],
     [
      "2026-08-16",
      62819.0
@@ -9091,28 +9087,28 @@
      44984.0
     ],
     [
+     "2026-12-22",
+     47984.0
+    ],
+    [
      "2026-12-23",
-     47137.0
+     47149.0
     ]
    ],
    "status": "live",
    "wk52hi": 96929.0,
    "wk52lo": 43018.0,
-   "ma50": 58341.0,
-   "ma200": 68647.0,
-   "rsi14": 50.0
+   "ma50": 57754.0,
+   "ma200": 68583.0,
+   "rsi14": 40.0
   },
   "ETH": {
    "label": "Ethereum",
    "group": "crypto",
    "decimals": 2,
-   "value": 1520.1,
+   "value": 1518.74,
    "asOf": "2026-12-23",
    "history": [
-    [
-     "2026-08-15",
-     1880.91
-    ],
     [
      "2026-08-16",
      1873.94
@@ -9626,16 +9622,20 @@
      1485.67
     ],
     [
+     "2026-12-22",
+     1545.01
+    ],
+    [
      "2026-12-23",
-     1520.1
+     1518.74
     ]
    ],
    "status": "live",
    "wk52hi": 3354.72,
    "wk52lo": 1327.89,
-   "ma50": 1707.36,
-   "ma200": 2036.48,
-   "rsi14": 57.7
+   "ma50": 1692.78,
+   "ma200": 2036.35,
+   "rsi14": 50.8
   }
  },
  "watchlist": {
@@ -24088,13 +24088,13 @@
   }
  },
  "pulse": {
-  "headline": "US equities retreating, S&P 500 -0.42% \u00b7 VIX 17.4 (normal)",
+  "headline": "US equities advancing, S&P 500 +0.66% \u00b7 VIX 17.3 (normal)",
   "bullets": [
-   "US equities retreating, S&P 500 -0.42% \u00b7 VIX 17.4 (normal).",
+   "US equities advancing, S&P 500 +0.66% \u00b7 VIX 17.3 (normal).",
    "Sector leader: Communication Services +1.09% \u00b7 Laggard: Consumer Staples -2.11%.",
-   "Biggest mover: Bitcoin (BTC) +4.79% on the day.",
+   "Biggest mover: Brent Crude (BRENT) -5.67% on the day.",
    "US 2s10s curve is positively sloped at +16bp.",
-   "Cross-asset check: equities and credit/vol disagree \u2014 a divergence worth treating skeptically rather than at face value.",
+   "Cross-asset check: equities, credit, and volatility are aligned risk-on.",
    "Breadth: 6/11 sectors positive on the day, 6/16 watchlist names trading above their 50-day average."
   ],
   "breadth": {
