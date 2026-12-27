@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:23:59Z",
+ "updated": "2026-12-27T09:53:02Z",
  "indices": {
   "SPX": {
    "label": "S&P 500",
@@ -4288,7 +4288,7 @@
    "group": "fx",
    "decimals": 4,
    "value": 1.2796,
-   "asOf": "2026-12-26",
+   "asOf": "2026-12-27",
    "history": [
     [
      "2026-06-28",
@@ -4807,7 +4807,7 @@
      1.275
     ],
     [
-     "2026-12-26",
+     "2026-12-27",
      1.2796
     ]
    ],
@@ -5894,7 +5894,7 @@
    "label": "Gold (front-month)",
    "group": "commodities",
    "decimals": 2,
-   "value": 3646.7,
+   "value": 3651.5,
    "asOf": "2026-12-24",
    "history": [
     [
@@ -6415,21 +6415,21 @@
     ],
     [
      "2026-12-24",
-     3646.7
+     3651.5
     ]
    ],
    "status": "live",
    "wk52hi": 5318.4,
    "wk52lo": 3515.4,
-   "ma50": 3849.84,
-   "ma200": 4280.67,
-   "rsi14": 37.4
+   "ma50": 3849.93,
+   "ma200": 4280.69,
+   "rsi14": 37.9
   },
   "SILVER": {
    "label": "Silver (front-month)",
    "group": "commodities",
    "decimals": 3,
-   "value": 42.424,
+   "value": 42.81,
    "asOf": "2026-12-24",
    "history": [
     [
@@ -6950,21 +6950,21 @@
     ],
     [
      "2026-12-24",
-     42.424
+     42.81
     ]
    ],
    "status": "live",
    "wk52hi": 115.08,
    "wk52lo": 40.052,
-   "ma50": 47.656,
-   "ma200": 62.913,
-   "rsi14": 38.5
+   "ma50": 47.664,
+   "ma200": 62.915,
+   "rsi14": 40.1
   },
   "WTI": {
    "label": "WTI Crude",
    "group": "commodities",
    "decimals": 2,
-   "value": 80.93,
+   "value": 80.63,
    "asOf": "2026-12-24",
    "history": [
     [
@@ -7485,21 +7485,21 @@
     ],
     [
      "2026-12-24",
-     80.93
+     80.63
     ]
    ],
    "status": "live",
    "wk52hi": 112.95,
    "wk52lo": 55.99,
    "ma50": 88.33,
-   "ma200": 89.55,
-   "rsi14": 44.8
+   "ma200": 89.54,
+   "rsi14": 44.2
   },
   "BRENT": {
    "label": "Brent Crude",
    "group": "commodities",
    "decimals": 2,
-   "value": 90.8,
+   "value": 87.94,
    "asOf": "2026-12-24",
    "history": [
     [
@@ -8020,21 +8020,21 @@
     ],
     [
      "2026-12-24",
-     90.8
+     87.94
     ]
    ],
    "status": "live",
    "wk52hi": 118.35,
    "wk52lo": 59.96,
-   "ma50": 97.33,
-   "ma200": 96.3,
-   "rsi14": 48.4
+   "ma50": 97.28,
+   "ma200": 96.29,
+   "rsi14": 43.4
   },
   "COPPER": {
    "label": "Copper (front-month)",
    "group": "commodities",
    "decimals": 3,
-   "value": 5.455,
+   "value": 5.512,
    "asOf": "2026-12-24",
    "history": [
     [
@@ -8555,15 +8555,15 @@
     ],
     [
      "2026-12-24",
-     5.455
+     5.512
     ]
    ],
    "status": "live",
    "wk52hi": 6.804,
    "wk52lo": 5.222,
-   "ma50": 5.902,
+   "ma50": 5.904,
    "ma200": 6.178,
-   "rsi14": 43.4
+   "rsi14": 46.7
   }
  },
  "crypto": {
@@ -8571,13 +8571,9 @@
    "label": "Bitcoin",
    "group": "crypto",
    "decimals": 0,
-   "value": 49382.0,
+   "value": 49674.0,
    "asOf": "2026-12-27",
    "history": [
-    [
-     "2026-08-19",
-     69266.0
-    ],
     [
      "2026-08-20",
      73033.0
@@ -9091,28 +9087,28 @@
      49856.0
     ],
     [
+     "2026-12-26",
+     49298.0
+    ],
+    [
      "2026-12-27",
-     49382.0
+     49674.0
     ]
    ],
    "status": "live",
    "wk52hi": 96929.0,
    "wk52lo": 43018.0,
-   "ma50": 56077.0,
-   "ma200": 68384.0,
+   "ma50": 55554.0,
+   "ma200": 68325.0,
    "rsi14": 56.0
   },
   "ETH": {
    "label": "Ethereum",
    "group": "crypto",
    "decimals": 2,
-   "value": 1580.76,
+   "value": 1593.25,
    "asOf": "2026-12-27",
    "history": [
-    [
-     "2026-08-19",
-     2251.46
-    ],
     [
      "2026-08-20",
      2326.38
@@ -9626,16 +9622,20 @@
      1587.82
     ],
     [
+     "2026-12-26",
+     1578.08
+    ],
+    [
      "2026-12-27",
-     1580.76
+     1593.25
     ]
    ],
    "status": "live",
    "wk52hi": 3354.72,
    "wk52lo": 1327.89,
-   "ma50": 1649.62,
-   "ma200": 2034.95,
-   "rsi14": 61.1
+   "ma50": 1636.71,
+   "ma200": 2034.8,
+   "rsi14": 61.0
   }
  },
  "watchlist": {
@@ -24092,7 +24092,7 @@
   "bullets": [
    "US equities advancing, S&P 500 +0.72% \u00b7 VIX 14.8 (calm).",
    "Sector leader: Communication Services +1.21% \u00b7 Laggard: Technology +0.45%.",
-   "Biggest mover: Silver (front-month) (SILVER) +2.32% on the day.",
+   "Biggest mover: Silver (front-month) (SILVER) +3.25% on the day.",
    "US 2s10s curve is positively sloped at +17bp.",
    "Cross-asset check: equities, credit, and volatility are aligned risk-on.",
    "Breadth: 11/11 sectors positive on the day, 8/16 watchlist names trading above their 50-day average."
