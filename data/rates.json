@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:55:54Z",
+ "updated": "2026-12-28T05:42:06Z",
  "banks": {
   "US": {
    "label": "Federal Reserve (upper target)",
@@ -369,7 +369,7 @@
      4.25
     ]
    ],
-   "status": "stale"
+   "status": "live"
   },
   "GB": {
    "label": "Bank of England",
