@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T15:51:11Z",
+ "updated": "2026-12-29T22:05:37Z",
  "indices": {
   "SPX": {
    "label": "S&P 500",
    "group": "indices",
    "decimals": 0,
-   "value": 7400.0,
+   "value": 7393.0,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -526,7 +526,7 @@
     ],
     [
      "2026-12-29",
-     7400.0
+     7393.0
     ]
    ],
    "status": "live",
@@ -534,13 +534,13 @@
    "wk52lo": 6344.0,
    "ma50": 7394.0,
    "ma200": 7399.0,
-   "rsi14": 57.0
+   "rsi14": 56.0
   },
   "DJI": {
    "label": "Dow Jones Ind. Avg.",
    "group": "indices",
    "decimals": 0,
-   "value": 50437.0,
+   "value": 50456.0,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -1061,7 +1061,7 @@
     ],
     [
      "2026-12-29",
-     50437.0
+     50456.0
     ]
    ],
    "status": "live",
@@ -1075,7 +1075,7 @@
    "label": "Nasdaq Composite",
    "group": "indices",
    "decimals": 0,
-   "value": 25054.0,
+   "value": 24936.0,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -1596,21 +1596,21 @@
     ],
     [
      "2026-12-29",
-     25054.0
+     24936.0
     ]
    ],
    "status": "live",
    "wk52hi": 27600.0,
    "wk52lo": 20795.0,
-   "ma50": 24803.0,
+   "ma50": 24801.0,
    "ma200": 25348.0,
-   "rsi14": 62.0
+   "rsi14": 60.0
   },
   "FTSE": {
    "label": "FTSE 100",
    "group": "indices",
    "decimals": 0,
-   "value": 10935.0,
+   "value": 10945.0,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -2131,7 +2131,7 @@
     ],
     [
      "2026-12-29",
-     10935.0
+     10945.0
     ]
    ],
    "status": "live",
@@ -2145,7 +2145,7 @@
    "label": "DAX",
    "group": "indices",
    "decimals": 0,
-   "value": 26534.0,
+   "value": 26494.0,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -2666,15 +2666,15 @@
     ],
     [
      "2026-12-29",
-     26534.0
+     26494.0
     ]
    ],
    "status": "live",
    "wk52hi": 26772.0,
    "wk52lo": 22301.0,
-   "ma50": 25738.0,
+   "ma50": 25737.0,
    "ma200": 25139.0,
-   "rsi14": 62.0
+   "rsi14": 61.0
   },
   "N225": {
    "label": "Nikkei 225",
@@ -3752,7 +3752,7 @@
    "label": "EUR/USD",
    "group": "fx",
    "decimals": 4,
-   "value": 1.0671,
+   "value": 1.0621,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -4273,21 +4273,21 @@
     ],
     [
      "2026-12-29",
-     1.0671
+     1.0621
     ]
    ],
    "status": "live",
    "wk52hi": 1.2018,
-   "wk52lo": 1.0671,
-   "ma50": 1.0971,
+   "wk52lo": 1.0621,
+   "ma50": 1.097,
    "ma200": 1.1395,
-   "rsi14": 31.8
+   "rsi14": 29.1
   },
   "GBPUSD": {
    "label": "GBP/USD",
    "group": "fx",
    "decimals": 4,
-   "value": 1.2789,
+   "value": 1.2742,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -4808,21 +4808,21 @@
     ],
     [
      "2026-12-29",
-     1.2789
+     1.2742
     ]
    ],
    "status": "live",
    "wk52hi": 1.3825,
-   "wk52lo": 1.275,
+   "wk52lo": 1.2742,
    "ma50": 1.3125,
    "ma200": 1.3339,
-   "rsi14": 29.6
+   "rsi14": 26.9
   },
   "USDJPY": {
    "label": "USD/JPY",
    "group": "fx",
    "decimals": 2,
-   "value": 162.68,
+   "value": 162.62,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -5343,21 +5343,21 @@
     ],
     [
      "2026-12-29",
-     162.68
+     162.62
     ]
    ],
    "status": "live",
    "wk52hi": 163.86,
    "wk52lo": 152.45,
-   "ma50": 159.67,
+   "ma50": 159.66,
    "ma200": 159.35,
-   "rsi14": 78.7
+   "rsi14": 78.4
   },
   "DXY": {
    "label": "US Dollar Index",
    "group": "fx",
    "decimals": 2,
-   "value": 106.44,
+   "value": 106.8,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -5878,15 +5878,15 @@
     ],
     [
      "2026-12-29",
-     106.44
+     106.8
     ]
    ],
    "status": "live",
-   "wk52hi": 106.62,
+   "wk52hi": 106.8,
    "wk52lo": 96.22,
    "ma50": 103.87,
    "ma200": 100.91,
-   "rsi14": 68.0
+   "rsi14": 70.3
   }
  },
  "commodities": {
@@ -5894,7 +5894,7 @@
    "label": "Gold (front-month)",
    "group": "commodities",
    "decimals": 2,
-   "value": 3574.9,
+   "value": 3556.9,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -6415,21 +6415,21 @@
     ],
     [
      "2026-12-29",
-     3574.9
+     3556.9
     ]
    ],
    "status": "live",
    "wk52hi": 5318.4,
    "wk52lo": 3515.4,
-   "ma50": 3826.37,
-   "ma200": 4265.62,
-   "rsi14": 31.5
+   "ma50": 3826.01,
+   "ma200": 4265.53,
+   "rsi14": 30.5
   },
   "SILVER": {
    "label": "Silver (front-month)",
    "group": "commodities",
    "decimals": 3,
-   "value": 41.97,
+   "value": 41.41,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -6950,21 +6950,21 @@
     ],
     [
      "2026-12-29",
-     41.97
+     41.41
     ]
    ],
    "status": "live",
    "wk52hi": 115.08,
    "wk52lo": 40.052,
-   "ma50": 47.05,
-   "ma200": 62.503,
-   "rsi14": 39.5
+   "ma50": 47.039,
+   "ma200": 62.5,
+   "rsi14": 37.3
   },
   "WTI": {
    "label": "WTI Crude",
    "group": "commodities",
    "decimals": 2,
-   "value": 80.18,
+   "value": 78.74,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -7485,21 +7485,21 @@
     ],
     [
      "2026-12-29",
-     80.18
+     78.74
     ]
    ],
    "status": "live",
    "wk52hi": 112.95,
    "wk52lo": 55.99,
-   "ma50": 87.55,
+   "ma50": 87.52,
    "ma200": 89.37,
-   "rsi14": 44.8
+   "rsi14": 41.6
   },
   "BRENT": {
    "label": "Brent Crude",
    "group": "commodities",
    "decimals": 2,
-   "value": 88.36,
+   "value": 86.88,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -8020,21 +8020,21 @@
     ],
     [
      "2026-12-29",
-     88.36
+     86.88
     ]
    ],
    "status": "live",
    "wk52hi": 118.35,
    "wk52lo": 59.96,
-   "ma50": 96.59,
-   "ma200": 96.18,
-   "rsi14": 45.2
+   "ma50": 96.56,
+   "ma200": 96.17,
+   "rsi14": 42.7
   },
   "COPPER": {
    "label": "Copper (front-month)",
    "group": "commodities",
    "decimals": 3,
-   "value": 5.468,
+   "value": 5.438,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -8555,15 +8555,15 @@
     ],
     [
      "2026-12-29",
-     5.468
+     5.438
     ]
    ],
    "status": "live",
    "wk52hi": 6.804,
    "wk52lo": 5.222,
-   "ma50": 5.859,
+   "ma50": 5.858,
    "ma200": 6.174,
-   "rsi14": 48.1
+   "rsi14": 46.4
   }
  },
  "crypto": {
@@ -8571,7 +8571,7 @@
    "label": "Bitcoin",
    "group": "crypto",
    "decimals": 0,
-   "value": 48159.0,
+   "value": 48029.0,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -9092,21 +9092,21 @@
     ],
     [
      "2026-12-29",
-     48159.0
+     48029.0
     ]
    ],
    "status": "live",
    "wk52hi": 96929.0,
    "wk52lo": 43018.0,
-   "ma50": 54492.0,
-   "ma200": 68173.0,
+   "ma50": 54489.0,
+   "ma200": 68172.0,
    "rsi14": 64.0
   },
   "ETH": {
    "label": "Ethereum",
    "group": "crypto",
    "decimals": 2,
-   "value": 1542.64,
+   "value": 1537.2,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -9627,15 +9627,15 @@
     ],
     [
      "2026-12-29",
-     1542.64
+     1537.2
     ]
    ],
    "status": "live",
    "wk52hi": 3354.72,
    "wk52lo": 1327.89,
-   "ma50": 1613.65,
-   "ma200": 2033.61,
-   "rsi14": 66.6
+   "ma50": 1613.54,
+   "ma200": 2033.59,
+   "rsi14": 65.8
   }
  },
  "watchlist": {
@@ -9643,7 +9643,7 @@
    "label": "Apple",
    "group": "watchlist",
    "decimals": 2,
-   "value": 343.68,
+   "value": 343.4,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -10164,21 +10164,21 @@
     ],
     [
      "2026-12-29",
-     343.68
+     343.4
     ]
    ],
    "status": "live",
    "wk52hi": 358.54,
    "wk52lo": 246.63,
-   "ma50": 345.73,
+   "ma50": 345.72,
    "ma200": 313.22,
-   "rsi14": 39.5
+   "rsi14": 39.3
   },
   "MSFT": {
    "label": "Microsoft",
    "group": "watchlist",
    "decimals": 2,
-   "value": 461.51,
+   "value": 461.84,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -10699,21 +10699,21 @@
     ],
     [
      "2026-12-29",
-     461.51
+     461.84
     ]
    ],
    "status": "live",
    "wk52hi": 555.8,
    "wk52lo": 352.83,
-   "ma50": 492.79,
+   "ma50": 492.8,
    "ma200": 451.11,
-   "rsi14": 42.6
+   "rsi14": 42.8
   },
   "NVDA": {
    "label": "Nvidia",
    "group": "watchlist",
    "decimals": 2,
-   "value": 141.42,
+   "value": 140.11,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -11234,21 +11234,21 @@
     ],
     [
      "2026-12-29",
-     141.42
+     140.11
     ]
    ],
    "status": "live",
    "wk52hi": 239.24,
    "wk52lo": 119.22,
-   "ma50": 164.25,
-   "ma200": 197.67,
-   "rsi14": 60.2
+   "ma50": 164.22,
+   "ma200": 197.66,
+   "rsi14": 58.9
   },
   "GOOGL": {
    "label": "Alphabet",
    "group": "watchlist",
    "decimals": 2,
-   "value": 286.77,
+   "value": 285.55,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -11769,21 +11769,21 @@
     ],
     [
      "2026-12-29",
-     286.77
+     285.55
     ]
    ],
    "status": "live",
    "wk52hi": 402.62,
    "wk52lo": 262.57,
-   "ma50": 290.37,
+   "ma50": 290.34,
    "ma200": 333.75,
-   "rsi14": 51.9
+   "rsi14": 50.8
   },
   "AMZN": {
    "label": "Amazon",
    "group": "watchlist",
    "decimals": 2,
-   "value": 272.95,
+   "value": 273.99,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -12304,21 +12304,21 @@
     ],
     [
      "2026-12-29",
-     272.95
+     273.99
     ]
    ],
    "status": "live",
    "wk52hi": 284.02,
    "wk52lo": 198.79,
-   "ma50": 258.54,
+   "ma50": 258.56,
    "ma200": 251.54,
-   "rsi14": 66.4
+   "rsi14": 68.2
   },
   "META": {
    "label": "Meta Platforms",
    "group": "watchlist",
    "decimals": 2,
-   "value": 726.54,
+   "value": 722.07,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -12839,21 +12839,21 @@
     ],
     [
      "2026-12-29",
-     726.54
+     722.07
     ]
    ],
    "status": "live",
    "wk52hi": 777.59,
    "wk52lo": 525.72,
-   "ma50": 649.09,
-   "ma200": 630.68,
-   "rsi14": 69.2
+   "ma50": 649.0,
+   "ma200": 630.66,
+   "rsi14": 67.4
   },
   "TSLA": {
    "label": "Tesla",
    "group": "watchlist",
    "decimals": 2,
-   "value": 386.88,
+   "value": 384.24,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -13374,21 +13374,21 @@
     ],
     [
      "2026-12-29",
-     386.88
+     384.24
     ]
    ],
    "status": "live",
-   "wk52hi": 459.64,
+   "wk52hi": 454.43,
    "wk52lo": 298.32,
-   "ma50": 384.08,
-   "ma200": 378.85,
-   "rsi14": 63.7
+   "ma50": 384.03,
+   "ma200": 378.84,
+   "rsi14": 62.0
   },
   "JPM": {
    "label": "JPMorgan Chase",
    "group": "watchlist",
    "decimals": 2,
-   "value": 311.38,
+   "value": 311.19,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -13909,21 +13909,21 @@
     ],
     [
      "2026-12-29",
-     311.38
+     311.19
     ]
    ],
    "status": "live",
    "wk52hi": 365.18,
    "wk52lo": 282.84,
    "ma50": 323.42,
-   "ma200": 326.38,
-   "rsi14": 49.8
+   "ma200": 326.37,
+   "rsi14": 49.6
   },
   "XOM": {
    "label": "Exxon Mobil",
    "group": "watchlist",
    "decimals": 2,
-   "value": 162.85,
+   "value": 162.84,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -14444,7 +14444,7 @@
     ],
     [
      "2026-12-29",
-     162.85
+     162.84
     ]
    ],
    "status": "live",
@@ -14452,13 +14452,13 @@
    "wk52lo": 118.49,
    "ma50": 165.46,
    "ma200": 157.76,
-   "rsi14": 50.2
+   "rsi14": 50.1
   },
   "UNH": {
    "label": "UnitedHealth",
    "group": "watchlist",
    "decimals": 2,
-   "value": 353.81,
+   "value": 353.85,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -14979,7 +14979,7 @@
     ],
     [
      "2026-12-29",
-     353.81
+     353.85
     ]
    ],
    "status": "live",
@@ -14987,13 +14987,13 @@
    "wk52lo": 259.02,
    "ma50": 374.43,
    "ma200": 376.65,
-   "rsi14": 43.0
+   "rsi14": 43.1
   },
   "JNJ": {
    "label": "Johnson & Johnson",
    "group": "watchlist",
    "decimals": 2,
-   "value": 258.28,
+   "value": 259.8,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -15514,21 +15514,21 @@
     ],
     [
      "2026-12-29",
-     258.28
+     259.8
     ]
    ],
    "status": "live",
    "wk52hi": 285.75,
    "wk52lo": 204.31,
-   "ma50": 267.39,
-   "ma200": 253.23,
-   "rsi14": 32.1
+   "ma50": 267.42,
+   "ma200": 253.24,
+   "rsi14": 34.8
   },
   "PG": {
    "label": "Procter & Gamble",
    "group": "watchlist",
    "decimals": 2,
-   "value": 174.66,
+   "value": 175.31,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -16049,21 +16049,21 @@
     ],
     [
      "2026-12-29",
-     174.66
+     175.31
     ]
    ],
    "status": "live",
    "wk52hi": 177.08,
    "wk52lo": 138.04,
-   "ma50": 169.36,
+   "ma50": 169.37,
    "ma200": 152.14,
-   "rsi14": 42.4
+   "rsi14": 44.2
   },
   "HD": {
    "label": "Home Depot",
    "group": "watchlist",
    "decimals": 2,
-   "value": 329.46,
+   "value": 330.36,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -16584,21 +16584,21 @@
     ],
     [
      "2026-12-29",
-     329.46
+     330.36
     ]
    ],
    "status": "live",
    "wk52hi": 391.05,
    "wk52lo": 281.15,
-   "ma50": 339.29,
-   "ma200": 328.04,
-   "rsi14": 27.5
+   "ma50": 339.3,
+   "ma200": 328.05,
+   "rsi14": 28.1
   },
   "V": {
    "label": "Visa",
    "group": "watchlist",
    "decimals": 2,
-   "value": 446.5,
+   "value": 446.89,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -17119,21 +17119,21 @@
     ],
     [
      "2026-12-29",
-     446.5
+     446.89
     ]
    ],
    "status": "live",
    "wk52hi": 447.41,
    "wk52lo": 295.52,
-   "ma50": 422.92,
+   "ma50": 422.93,
    "ma200": 363.26,
-   "rsi14": 58.0
+   "rsi14": 58.4
   },
   "WMT": {
    "label": "Walmart",
    "group": "watchlist",
    "decimals": 2,
-   "value": 124.26,
+   "value": 124.61,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -17654,21 +17654,21 @@
     ],
     [
      "2026-12-29",
-     124.26
+     124.61
     ]
    ],
    "status": "live",
    "wk52hi": 134.2,
    "wk52lo": 102.63,
    "ma50": 124.77,
-   "ma200": 118.81,
-   "rsi14": 42.0
+   "ma200": 118.82,
+   "rsi14": 43.5
   },
   "DIS": {
    "label": "Walt Disney",
    "group": "watchlist",
    "decimals": 2,
-   "value": 135.21,
+   "value": 135.5,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -18189,7 +18189,7 @@
     ],
     [
      "2026-12-29",
-     135.21
+     135.5
     ]
    ],
    "status": "live",
@@ -18197,7 +18197,7 @@
    "wk52lo": 92.42,
    "ma50": 122.8,
    "ma200": 107.31,
-   "rsi14": 55.6
+   "rsi14": 56.3
   }
  },
  "sectors": {
@@ -18205,7 +18205,7 @@
    "label": "Technology",
    "group": "sectors",
    "decimals": 2,
-   "value": 166.93,
+   "value": 166.3,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -18726,21 +18726,21 @@
     ],
     [
      "2026-12-29",
-     166.93
+     166.3
     ]
    ],
    "status": "live",
    "wk52hi": 202.0,
    "wk52lo": 127.5,
-   "ma50": 168.3,
-   "ma200": 174.0,
-   "rsi14": 59.8
+   "ma50": 168.28,
+   "ma200": 173.99,
+   "rsi14": 58.8
   },
   "XLF": {
    "label": "Financials",
    "group": "sectors",
    "decimals": 2,
-   "value": 55.94,
+   "value": 55.97,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -19261,7 +19261,7 @@
     ],
     [
      "2026-12-29",
-     55.94
+     55.97
     ]
    ],
    "status": "live",
@@ -19269,13 +19269,13 @@
    "wk52lo": 47.81,
    "ma50": 56.26,
    "ma200": 54.52,
-   "rsi14": 46.9
+   "rsi14": 47.1
   },
   "XLE": {
    "label": "Energy",
    "group": "sectors",
    "decimals": 2,
-   "value": 62.72,
+   "value": 63.11,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -19796,21 +19796,21 @@
     ],
     [
      "2026-12-29",
-     62.72
+     63.11
     ]
    ],
    "status": "live",
    "wk52hi": 70.02,
-   "wk52lo": 44.62,
-   "ma50": 63.22,
+   "wk52lo": 44.71,
+   "ma50": 63.23,
    "ma200": 60.45,
-   "rsi14": 50.3
+   "rsi14": 51.8
   },
   "XLV": {
    "label": "Health Care",
    "group": "sectors",
    "decimals": 2,
-   "value": 181.09,
+   "value": 181.71,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -20331,21 +20331,21 @@
     ],
     [
      "2026-12-29",
-     181.09
+     181.71
     ]
    ],
    "status": "live",
    "wk52hi": 189.66,
    "wk52lo": 142.84,
-   "ma50": 182.2,
+   "ma50": 182.21,
    "ma200": 164.02,
-   "rsi14": 36.8
+   "rsi14": 38.9
   },
   "XLY": {
    "label": "Consumer Discretionary",
    "group": "sectors",
    "decimals": 2,
-   "value": 118.38,
+   "value": 118.42,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -20866,7 +20866,7 @@
     ],
     [
      "2026-12-29",
-     118.38
+     118.42
     ]
    ],
    "status": "live",
@@ -20874,13 +20874,13 @@
    "wk52lo": 105.66,
    "ma50": 117.43,
    "ma200": 115.58,
-   "rsi14": 54.7
+   "rsi14": 54.9
   },
   "XLP": {
    "label": "Consumer Staples",
    "group": "sectors",
    "decimals": 2,
-   "value": 88.81,
+   "value": 89.24,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -21401,7 +21401,7 @@
     ],
     [
      "2026-12-29",
-     88.81
+     89.24
     ]
    ],
    "status": "live",
@@ -21409,13 +21409,13 @@
    "wk52lo": 76.62,
    "ma50": 89.96,
    "ma200": 85.35,
-   "rsi14": 34.3
+   "rsi14": 35.8
   },
   "XLI": {
    "label": "Industrials",
    "group": "sectors",
    "decimals": 2,
-   "value": 169.23,
+   "value": 169.13,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -21936,21 +21936,21 @@
     ],
     [
      "2026-12-29",
-     169.23
+     169.13
     ]
    ],
    "status": "live",
    "wk52hi": 186.51,
    "wk52lo": 155.12,
-   "ma50": 166.45,
+   "ma50": 166.44,
    "ma200": 172.39,
-   "rsi14": 54.9
+   "rsi14": 54.7
   },
   "XLB": {
    "label": "Materials",
    "group": "sectors",
    "decimals": 2,
-   "value": 49.92,
+   "value": 49.98,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -22471,21 +22471,21 @@
     ],
     [
      "2026-12-29",
-     49.92
+     49.98
     ]
    ],
    "status": "live",
    "wk52hi": 53.9,
    "wk52lo": 45.35,
-   "ma50": 51.03,
+   "ma50": 51.04,
    "ma200": 51.02,
-   "rsi14": 41.2
+   "rsi14": 41.8
   },
   "XLU": {
    "label": "Utilities",
    "group": "sectors",
    "decimals": 2,
-   "value": 43.38,
+   "value": 43.59,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -23006,7 +23006,7 @@
     ],
     [
      "2026-12-29",
-     43.38
+     43.59
     ]
    ],
    "status": "live",
@@ -23014,13 +23014,13 @@
    "wk52lo": 39.25,
    "ma50": 43.23,
    "ma200": 43.97,
-   "rsi14": 46.5
+   "rsi14": 48.6
   },
   "XLRE": {
    "label": "Real Estate",
    "group": "sectors",
    "decimals": 2,
-   "value": 44.99,
+   "value": 44.87,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -23541,7 +23541,7 @@
     ],
     [
      "2026-12-29",
-     44.99
+     44.87
     ]
    ],
    "status": "live",
@@ -23549,13 +23549,13 @@
    "wk52lo": 40.01,
    "ma50": 43.71,
    "ma200": 43.65,
-   "rsi14": 62.1
+   "rsi14": 60.2
   },
   "XLC": {
    "label": "Communication Services",
    "group": "sectors",
    "decimals": 2,
-   "value": 116.34,
+   "value": 116.02,
    "asOf": "2026-12-29",
    "history": [
     [
@@ -24076,31 +24076,30 @@
     ],
     [
      "2026-12-29",
-     116.34
+     116.02
     ]
    ],
    "status": "live",
    "wk52hi": 120.08,
    "wk52lo": 99.9,
    "ma50": 108.04,
-   "ma200": 111.32,
-   "rsi14": 62.4
+   "ma200": 111.31,
+   "rsi14": 61.4
   }
  },
  "pulse": {
-  "headline": "US equities retreating, S&P 500 -0.26% \u00b7 VIX 15.6 (normal)",
+  "headline": "US equities retreating, S&P 500 -0.35% \u00b7 VIX 15.6 (normal)",
   "bullets": [
-   "US equities retreating, S&P 500 -0.26% \u00b7 VIX 15.6 (normal).",
-   "Sector leader: Energy +0.67% \u00b7 Laggard: Utilities -0.57%.",
-   "Biggest mover: Brent Crude (BRENT) -1.99% on the day.",
+   "US equities retreating, S&P 500 -0.35% \u00b7 VIX 15.6 (normal).",
+   "Sector leader: Energy +1.30% \u00b7 Laggard: Communication Services -0.84%.",
+   "Biggest mover: Brent Crude (BRENT) -3.63% on the day.",
    "US 2s10s curve is positively sloped at +19bp.",
-   "Cross-asset check: equities and credit/vol disagree \u2014 a divergence worth treating skeptically rather than at face value.",
-   "Breadth: 2/11 sectors positive on the day, 6/16 watchlist names trading above their 50-day average."
+   "Breadth: 3/11 sectors positive on the day, 6/16 watchlist names trading above their 50-day average."
   ],
   "breadth": {
    "watchlistAbove50dma": 6,
    "watchlistTotal": 16,
-   "sectorsPositive": 2,
+   "sectorsPositive": 3,
    "sectorsTotal": 11
   }
  }
